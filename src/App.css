@@ -33,20 +33,17 @@
 #root {
   margin: 0 auto;
   text-align: center;
-  height: 100dvh;
-  overflow-y: auto;
-  overscroll-behavior: none;
-  -webkit-overflow-scrolling: touch;
+  min-height: 100dvh;
   background-color: #ffff;
-  scroll-behavior: smooth;
-
 }
 
-body, html {
-  min-height: 100dvh;
-  overflow: hidden;
-  background-color: #367DED;
+html {
+  scroll-behavior: smooth;
+}
 
+body {
+  min-height: 100dvh;
+  background-color: #367DED;
 }
 
 *{font-family: "Nunito", sans-serif;

@@ -5,9 +5,10 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { useState } from 'react'
 import PoupZoom from "../components/poupzoom"
+import { Link } from "react-router-dom";
 
 
-export default function Project({ titulo, descricao, lista, imagem }) {
+export default function Project({ slug, titulo, descricao, lista, imagem }) {
 
     const [datapoup, setDataPoup] = useState({ img: "", title: "" })
 
@@ -46,6 +47,13 @@ export default function Project({ titulo, descricao, lista, imagem }) {
                     </SwiperSlide>
                 ))}
             </Swiper>
+
+            <Link
+    to={`/${slug}`}
+    className="bg-white text-[#367DED] font-bold px-6 py-3 rounded-md hover:bg-gray-100 transition mt-4"
+>
+    CONHECER SOLUÇÃO →
+</Link>
 
             {datapoup.img.length > 0 && datapoup.title.length > 0 ?
                 <PoupZoom imagem={imagem} titulo={datapoup.title} functionx={() => setDataPoup({ img: "", title: "" })} />
