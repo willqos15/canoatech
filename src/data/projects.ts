@@ -1,5 +1,5 @@
 export const projects = [
-    {
+    {   slug: "edtech",
         titulo: "EDTECH PALAVRAS",
         descricao: "Transforme o conteúdo da sua grade curricular em dinâmicas gamificadas em grupo que aumentam o engajamento e a participação em sala de aula.",
         lista: [
@@ -16,7 +16,7 @@ export const projects = [
             "https://res.cloudinary.com/drklvmtqp/image/upload/v1768502489/Captura_de_tela_2026-01-15_153804_bev9xl.png",
         ],
     },
-    {
+    {slug: "cypherzap",
         titulo: "CypherZap",
         descricao: "Um sistema de automação de mensagens para WhatsApp que facilita o envio de comunicados para listas de contatos.",
         lista: [
@@ -34,7 +34,7 @@ export const projects = [
         ],
     },
 
-     {
+     {slug: "lojapi",
         titulo: "LOJAPI",
         descricao: "Uma plataforma para criar sua loja na internet, com catálogo de produtos, estoque, vendas e clientes em um único sistema.",
         lista: [
@@ -55,7 +55,7 @@ export const projects = [
 
         ],
     },
-    {
+    {   slug: "chatbot",
         titulo: "CHATBOT DE FEEDBACKS",
         descricao: "Um chat de atendimento exclusivo para registrar a opinião dos seus clientes. As experiências são catalogadas permitindo que você entenda melhor o seu negócio.",
         lista: [
@@ -71,7 +71,7 @@ export const projects = [
             "https://res.cloudinary.com/drklvmtqp/image/upload/v1767753617/Captura_de_tela_2026-01-06_233836_by8618.png",
         ],
     },
-    {
+    {   slug: "achadoseperdidos",
         titulo: "ACHADOS E PERDIDOS",
         descricao: "Sistema online para organizar, controlar e devolver itens com agilidade, ideal para escolas e pequenas empresas.",
         lista: [
